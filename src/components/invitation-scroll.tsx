@@ -12,7 +12,7 @@ import { HERO_PORTRAIT } from "@/lib/photos";
 
 const unfoldEase = [0.22, 1, 0.36, 1] as const;
 
-const GOOGLE_SHEET_WEBHOOK_URL = "<PASTE_YOUR_WEB_APP_URL_HERE>";
+const GOOGLE_SHEET_WEBHOOK_URL = "https://google.com";
 
 const RSVP_DEADLINE_AT = "2027-01-02T23:59:59+09:00";
 const RSVP_SENT_KEY = "yuika_rsvp_lin_hanni_20270117";
