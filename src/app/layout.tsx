@@ -40,9 +40,22 @@ const mincho = Noto_Serif_JP({
 });
 
 export const metadata: Metadata = {
-  title: "LIN & HANNI • Royal Golden Key | YUIKA-Floral",
+  title: "LIN & HANNI — Wedding Invitation | YUIKA-JP",
   description:
-    "A royal golden key wedding invitation for LIN & HANNI, 17 Jan 2027 in Tokyo. Crafted by YUIKA-Floral.",
+    "17 Jan 2027 • Batur Tokyo — You are cordially invited to celebrate the wedding of LIN & HANNI.",
+  openGraph: {
+    title: "LIN & HANNI — Wedding Invitation | YUIKA-JP",
+    description:
+      "17 Jan 2027 • Batur Tokyo — You are cordially invited to celebrate the wedding of LIN & HANNI.",
+    images: ["/og-cover.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "LIN & HANNI — Wedding Invitation | YUIKA-JP",
+    description:
+      "17 Jan 2027 • Batur Tokyo — You are cordially invited to celebrate the wedding of LIN & HANNI.",
+    images: ["/og-cover.jpg"],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
