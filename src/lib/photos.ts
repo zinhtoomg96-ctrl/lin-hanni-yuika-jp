@@ -12,4 +12,4 @@ export const COUPLE_PHOTOS = [
   "/couple/IMG_2718.JPG",
 ] as const;
 
-export const HERO_PORTRAIT = "/couple/IMG_2708.JPG";
+export const HERO_PORTRAIT = "/couple/intro-photo.jpeg";

@@ -259,7 +259,7 @@ export function KeyholeGate({
                     alt=""
                     fill
                     quality={90}
-                    className="object-cover object-top"
+                    className="object-cover object-[center_22%]"
                     sizes="184px"
                   />
                   <span className="foil-face" aria-hidden />
